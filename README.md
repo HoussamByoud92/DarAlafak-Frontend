@@ -58,6 +58,9 @@ The platform provides a **customer-facing website** for discovering and buying b
 
 
 ---
+## Contributors
+#Nada Jamim
+#Houssam Byoud
 
 ## 🚀 Tech Stack
 - [Next.js 15](https://nextjs.org/) (App Router, TypeScript, ESLint, i18next)  
